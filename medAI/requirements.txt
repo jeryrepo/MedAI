@@ -1,0 +1,6 @@
+langchain>=0.0.300
+langchain-groq
+faiss-cpu
+sentence-transformers
+huggingface-hub
+PyPDF2
