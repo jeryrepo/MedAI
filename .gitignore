@@ -1,0 +1,40 @@
+# Environment secrets
+.env
+*.env
+!.env.example
+
+# Medical reference PDFs (copyrighted, not for redistribution)
+data/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Vector store / FAISS index artifacts
+*.faiss
+*.pkl
+faiss_index/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
