@@ -4,11 +4,11 @@ A modular multi-agent medical assistant that replicates structured clinical reas
 
 Built for the **IGNITE Hackathon**, led by [Hassan Hashmi](https://github.com/jeryrepo).
 
-> ⚠️ **This is a hackathon prototype, not a medical device.** It does not provide real medical advice and must not be used for actual patient care or clinical decision-making. See [Disclaimer](#disclaimer).
+>  **This is a hackathon prototype, not a medical device.** It does not provide real medical advice and must not be used for actual patient care or clinical decision-making. See [Disclaimer](#disclaimer).
 
 ## Status
 
-🚧 **Active development / CLI prototype.** Core agent logic is implemented; a few pieces (noted below) are still in progress. Containerized deployment to Google Cloud Run is planned next, following a similar Docker/Cloud Run pattern to my other project, [Micro-Pockets](https://github.com/jeryrepo).
+ **Active development / CLI prototype.** Core agent logic is implemented; a few pieces (noted below) are still in progress. Containerized deployment to Google Cloud Run is planned next, following a similar Docker/Cloud Run pattern to my other project, [Micro-Pockets](https://github.com/jeryrepo).
 
 ## How it works
 
